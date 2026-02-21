@@ -20,6 +20,9 @@
   },
   "homepage": "https://github.com/philopt/platoflame#readme",
   "dependencies": {
+    "@capacitor/cli": "^8.1.0",
+    "@capacitor/core": "^8.1.0",
+    "@capacitor/ios": "^8.1.0",
     "phaser": "^3.90.0",
     "vite": "^7.3.1"
   }
